@@ -140,3 +140,9 @@ Wins were the strongest predictor of All-Pro seasons in our models, particularly
 
 ## Efficiency vs Production
 
+Production statistics like yards and touchdowns ended up being better predictors of All-Pro status than efficiency metrics like yards per reception and passer rating for QBs and WRs. RBs however were most affected by the yards per touch metric. Efficient Rbs and high-production QBs and WRs get the All-Pro nods.
+
+## Overall
+
+Our models ended up being pretty good predictors across the board, with QBs being the most accurate model. An interesting direction this could be taken in the future would be adding more in-depth efficiency metrics from advanced football analytics sources like PFF to plot average separation score, QBR, and PFF grades against All-Pro teams to see if efficiency metrics have a greater effect than previously thought.
+
