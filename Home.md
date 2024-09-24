@@ -110,11 +110,15 @@ Let's look at how our models graded using these statistics:
 After grading our models, it's now time to do a bit of cleanup to get rid of features that do not significantly impact each model. We can do this through a process called Recursive Feature Elimination (RFE), that automates the grading and dropping of features that do not impact the model using the following code:
 
 `rfe_model = LogisticRegression(max_iter=10000, solver='liblinear')
+
 rfe = RFE(rfe_model, n_features_to_select=5)
+
 rfe.fit(rec_x_train, rec_y_train)
 
 rfe_features = rec_x.columns[rfe.support_]
+
 print("\nSelected Features by RFE:")
+
 print(rfe_features)`
 
 
