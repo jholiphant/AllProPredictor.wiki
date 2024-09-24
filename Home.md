@@ -12,6 +12,9 @@ Getting selected to an All-Pro team is one of the highest individual accolades a
 
 We start with 13 datasets, 1 that holds yearly player data dating back to 2012, and the other 12 holding the list of All-Pro teams from 2023-2012. Our job is to find a way to combine all of this information into one dataset that holds yearly stats from each player and a designation for if that player made an All-Pro team that year.
 
+<img width="595" alt="image" src="https://github.com/user-attachments/assets/be0e5e45-018b-4c7f-9b90-744d8e1bfe96">
+
+
 
 The above diagram depicts our source to target architecture flow that we need to achieve before we can begin modeling. First, we append each of the 12 All Pro lists to one another using Python's .concat() function, giving us the Allpros dataframe. Once that is acheived, we perform a left join on the two datasets by matching the player name and year in both and attaching 1 if the player made the All Pro team that year and a 0 if not:
 
