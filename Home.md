@@ -87,36 +87,8 @@ Feature Importance Table: tells us how well each selected feature is doing at pr
 
 - Coefficients represent the change in the log odds for a one-unit change in the predictor variable, the futher from zero the better
 - Odds Ratios compare the odds of an event for two groups defined by a specific variable, so an odds ratio of greater than 1 signifies a significant mover of odds for a feature
+
 Let's look at how our models graded using these statistics:
+<img width="947" alt="image" src="https://github.com/user-attachments/assets/986345f7-2e48-4422-b0e9-38dbc766397d">
 
-About
-Building predictive models to predict All-Pro Team appearances for NFL Players by season
 
-Resources
-[ Readme](https://github.com/jholiphant/AllProPredictor#readme-ov-file)
-[ Activity](https://github.com/jholiphant/AllProPredictor/activity)
-Stars
-[ 0 stars](https://github.com/jholiphant/AllProPredictor/stargazers)
-Watchers
-[ 1 watching](https://github.com/jholiphant/AllProPredictor/watchers)
-Forks
-[ 0 forks](https://github.com/jholiphant/AllProPredictor/forks)
-[Releases](https://github.com/jholiphant/AllProPredictor/releases)
-No releases published
-[Create a new release](https://github.com/jholiphant/AllProPredictor/releases/new)
-[Packages](https://github.com/users/jholiphant/packages?repo_name=AllProPredictor)
-No packages published
-[Publish your first package](https://github.com/jholiphant/AllProPredictor/packages)
-Languages
-Jupyter Notebook
-100.0%
-Footer
-© 2024 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
-[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
-[Security](https://github.com/security)
-[Status](https://www.githubstatus.com/)
-[Docs](https://docs.github.com/)
-[Contact](https://support.github.com/?tags=dotcom-footer)
-Manage cookies
