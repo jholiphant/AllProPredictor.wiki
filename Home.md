@@ -130,7 +130,7 @@ print(rfe_features)`
 - Our RB model has dropped no features, leaving the model the same
 - Our WR model has dropped receiving touchdowns, draft overall, air yards, and yards after catch
 
-## Re-running our models Gives us the following changes in grading:
+## Re-running our models gives us the following changes in grading:
 
 - For WR's: AUC Score improved from 0.88 to 0.90, but our other scores stayed largely the same
 - For QB's: AUC Score improved from 0.95 to 0.97, and the coefficients and odds ratio for wins and passing touchdowns increased
