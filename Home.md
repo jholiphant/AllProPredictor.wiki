@@ -25,11 +25,14 @@ After this and a few other data cleaning exercises, we are now ready for some an
 
 Before creating our logistic regression models, we need to partition our data into 3 separate dataframes, one for QB's, one for WR's, and one for RB's since each position have different relevant statistics for us to leverage.
 
-rec = merged['position'].values == 'WR' receivers = merged.loc[rec]
+rec = merged['position'].values == 'WR' 
+receivers = merged.loc[rec]
 
-rb = merged['position'].values == 'RB' rbacks = merged.loc[rb]
+rb = merged['position'].values == 'RB' 
+rbacks = merged.loc[rb]
 
-qb = merged['position'].values == 'QB' quarterbacks = merged.loc[qb]
+qb = merged['position'].values == 'QB' 
+quarterbacks = merged.loc[qb]
 
 # Model Creation
 
@@ -91,6 +94,27 @@ Now it's time to grade our models, and there are a few different ways we are goi
 - Odds Ratios compare the odds of an event for two groups defined by a specific variable, so an odds ratio of greater than 1 signifies a significant mover of odds for a feature
 
 Let's look at how our models graded using these statistics:
+
 <img width="941" alt="image" src="https://github.com/user-attachments/assets/9ea6e28d-fee6-4776-a4f7-8d406a9b7b7d">
+
+## Takeaways
+
+- All 3 of our models were generally quite good at predicting the binary outcome, but were much better at seeing All-Pros vs non All-Pros
+- Our QB model was best, but the other two were no slouches
+- For QB, wins and passing touchdowns had a greatly positive effect on becoming an All-Pro
+- For RB, yards per touch and total touchdowns had the most positive impact on becoming an All-Pro
+- For WR, wins and receiving touchdowns had the greatest effect, but this model had the weakest features by comparison
+
+# Recursive Feature Elimination
+
+After grading our models, it's now time to do a bit of cleanup to get rid of features that do not significantly impact each model. We can do this through a process called Recursive Feature Elimination (RFE), that automates the grading and dropping of features that do not impact the model using the following code:
+
+`rfe_model = LogisticRegression(max_iter=10000, solver='liblinear')
+rfe = RFE(rfe_model, n_features_to_select=5)
+rfe.fit(rec_x_train, rec_y_train)
+
+rfe_features = rec_x.columns[rfe.support_]
+print("\nSelected Features by RFE:")
+print(rfe_features)`
 
 
