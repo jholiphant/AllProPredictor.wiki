@@ -121,4 +121,22 @@ print("\nSelected Features by RFE:")
 
 print(rfe_features)`
 
+## Running this for all 3 models, we get the following results:
+
+- Our QB model has dropped passing yards as a feature while keeping the rest
+- Our RB model has dropped no features, leaving the model the same
+- Our WR model has dropped receiving touchdowns, draft overall, air yards, and yards after catch
+
+## Re-running our models Gives us the following changes in grading:
+
+- For WR's: AUC Score improved from 0.88 to 0.90, but our other scores stayed largely the same
+- For QB's: AUC Score improved from 0.95 to 0.97, and the coefficients and odds ratio for wins and passing touchdowns increased
+
+# Conclusion
+
+## Winning Over Everything
+
+Wins were the strongest predictor of All-Pro seasons in our models, particularly among QBs. This is in line with intuition among NFL fans, as QB performance is most often associated with team success, but positive team performance also correlated with WR and RB success too.
+
+## Efficiency vs Production
 
